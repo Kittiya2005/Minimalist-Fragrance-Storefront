@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KORA &amp; DEW — Atelier น้ำหอมมินิมอล</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Thai:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <span>ส่งฟรีทั่วประเทศเมื่อสั่งซื้อครบ ฿2,500 &nbsp;•&nbsp; แถมฟรีเทสเตอร์ขนาดพกพาทุกคำสั่งซื้อ</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-left" aria-label="หมวดหมู่หลัก">
+        <a href="#product-showcase" class="nav-link active">สินค้า</a>
+        <a href="#scent-story" class="nav-link">เรื่องราวกลิ่น</a>
+        <a href="#collection" class="nav-link">คอลเลกชัน</a>
+      </nav>
+
+      <a href="#" class="brand-logo">KORA &amp; DEW</a>
+
+      <nav class="nav-right" aria-label="ข้อมูลร้านค้า">
+        <a href="#faq" class="nav-link">คำถามที่พบบ่อย</a>
+        <button class="cart-trigger" id="openCartBtn" aria-label="เปิดตะกร้าสินค้า">
+          <span>ตะกร้า</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Nav -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <div class="mobile-nav-drawer">
+      <div class="drawer-head">
+        <span class="brand-logo">KORA &amp; DEW</span>
+        <button class="icon-btn" id="closeMobileMenuBtn" aria-label="ปิดเมนู">&times;</button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="#product-showcase" class="mobile-link">สินค้า (Product Detail)</a>
+        <a href="#scent-story" class="mobile-link">เรื่องราวกลิ่น &amp; โน้ตน้ำหอม</a>
+        <a href="#collection" class="mobile-link">คอลเลกชันน้ำหอมทั้งหมด</a>
+        <a href="#faq" class="mobile-link">คำถามที่พบบ่อย</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb-bar">
+      <a href="#collection">หน้าแรก</a>
+      <span>/</span>
+      <a href="#collection">Eau de Parfum</a>
+      <span>/</span>
+      <span id="breadcrumbTitle">01 — Velour Fig &amp; Cedar</span>
+    </div>
+
+    <!-- Main Product Showcase (Inspired by minimalist editorial PDP) -->
+    <section id="product-showcase" class="container product-section">
+      <div class="product-grid">
+        <!-- Left: Visual Gallery & Bottle Artwork -->
+        <div class="gallery-column">
+          <div class="main-visual-frame" id="mainVisualFrame">
+            <span class="visual-tag" id="visualTag">EXTRAIT DE PARFUM • 22% OIL</span>
+            <div class="bottle-stage" id="bottleStage">
+              <div class="bottle-cap"></div>
+              <div class="bottle-collar"></div>
+              <div class="bottle-glass" id="bottleGlass">
+                <div class="bottle-liquid" id="bottleLiquid"></div>
+                <div class="bottle-label">
+                  <span class="label-brand">KORA &amp; DEW</span>
+                  <span class="label-code" id="labelCode">NO. 01</span>
+                  <span class="label-name" id="labelName">VELOUR FIG &amp; CEDAR</span>
+                  <span class="label-vol" id="labelVol">50 ML / 1.7 FL. OZ.</span>
+                </div>
+              </div>
+              <div class="bottle-shadow"></div>
+            </div>
+          </div>
+
+          <!-- Thumbnail / View Switcher -->
+          <div class="thumb-row">
+            <button class="thumb-card active" data-view="bottle" type="button">
+              <span class="thumb-title">ขวดน้ำหอม</span>
+              <span class="thumb-sub">Minimal Glass</span>
+            </button>
+            <button class="thumb-card" data-view="notes" type="button">
+              <span class="thumb-title">โครงสร้างกลิ่น</span>
+              <span class="thumb-sub">Top / Heart / Base</span>
+            </button>
+            <button class="thumb-card" data-view="mood" type="button">
+              <span class="thumb-title">บรรยากาศกลิ่น</span>
+              <span class="thumb-sub">Sillage &amp; Longevity</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Product Details, Variant & Size Picker, Add to Cart -->
+        <div class="details-column">
+          <div class="product-meta-top">
+            <span class="eyebrow" id="productSubtitle">WOODY GREEN • UNISEX</span>
+            <div class="rating-pill">
+              <span>★ 4.9</span>
+              <span class="muted">(128 รีวิว)</span>
+            </div>
+          </div>
+
+          <h1 class="product-title" id="productTitle">01 — Velour Fig &amp; Cedar</h1>
+          <p class="product-price" id="productPrice">฿2,890</p>
+
+          <p class="product-desc" id="productDesc">
+            ความละมุนของใบมะเดื่อสดและผลฟิกสุกฉ่ำ ผสานความอบอุ่นของไม้ซีดาร์เวอร์จิเนียและไวท์มัสก์ ให้ความรู้สึกสงบ เรียบหรู เหมือนแสงแดดอ่อนยามเช้าในห้องสมุดไม้เก่า
+          </p>
+
+          <!-- Fragrance Variant Switcher -->
+          <div class="option-block">
+            <div class="option-header">
+              <span class="option-label">เลือกกลิ่น</span>
+              <span class="option-selected" id="selectedVariantLabel">Velour Fig &amp; Cedar</span>
+            </div>
+            <div class="variant-grid" id="variantGrid"></div>
+          </div>
+
+          <!-- Bottle Size Selector -->
+          <div class="option-block">
+            <div class="option-header">
+              <span class="option-label">ขนาดขวด</span>
+              <span class="option-selected" id="selectedSizeLabel">50 ml</span>
+            </div>
+            <div class="size-grid" id="sizeGrid"></div>
+          </div>
+
+          <!-- Quantity + Add to Bag -->
+          <div class="purchase-row">
+            <div class="qty-box">
+              <button type="button" class="qty-btn" id="qtyMinus" aria-label="ลดจำนวน">−</button>
+              <span id="qtyValue">1</span>
+              <button type="button" class="qty-btn" id="qtyPlus" aria-label="เพิ่มจำนวน">+</button>
+            </div>
+            <button type="button" class="btn-primary add-to-cart-btn" id="addToCartBtn">
+              <span>เพิ่มลงตะกร้า</span>
+              <span id="addBtnPrice">• ฿2,890</span>
+            </button>
+          </div>
+
+          <!-- Scent Pyramid Quick Card -->
+          <div class="notes-card">
+            <div class="note-row">
+              <span class="note-stage">TOP</span>
+              <span class="note-ingredients" id="topNotes">Green Fig Leaf, Bergamot Zest, Crushed Cardamom</span>
+            </div>
+            <div class="note-row">
+              <span class="note-stage">HEART</span>
+              <span class="note-ingredients" id="heartNotes">Ripe Black Fig, Iris Root, White Tea</span>
+            </div>
+            <div class="note-row">
+              <span class="note-stage">BASE</span>
+              <span class="note-ingredients" id="baseNotes">Virginia Cedarwood, Creamy Sandalwood, Skin Musk</span>
+            </div>
+          </div>
+
+          <!-- Accordions: Description, How to Wear, Shipping -->
+          <div class="accordion-list">
+            <div class="accordion-item open">
+              <button type="button" class="accordion-trigger">
+                <span>รายละเอียดและความติดทน</span>
+                <span class="acc-icon">−</span>
+              </button>
+              <div class="accordion-content">
+                <p id="longevityText">ติดทนบนผิวประมาณ 6–8 ชั่วโมง และติดบนเสื้อผ้าได้ยาวนานยิ่งขึ้น เหมาะกับอากาศเมืองไทยทั้งกลางวันและกลางคืนโดยไม่ฉุนเกินไป</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger">
+                <span>วิธีฉีดน้ำหอมให้กลิ่นฟุ้งละมุน</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>ฉีดห่างจากผิวประมาณ 15–20 ซม. บริเวณจุดชีพจร เช่น ด้านหลังใบหู ลำคอ ข้อพับแขน หรือชายเสื้อ หลีกเลี่ยงการถูข้อมือเข้าด้วยกันเพื่อคงโครงสร้างโน้ตกลิ่น</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger">
+                <span>การจัดส่งและการรับประกัน</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>จัดส่งภายใน 1–2 วันทำการ ห่อกันกระแทกอย่างดี พร้อมเทสเตอร์กลิ่นที่เลือกในกล่อง หากขวดเสียหายจากการขนส่ง ยินดีเปลี่ยนขวดใหม่ทันที</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scent Story & Performance Section -->
+    <section id="scent-story" class="story-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">OLFACTORY ARCHITECTURE</span>
+          <h2>ออกแบบมาเพื่อผิวและอากาศของคนไทย</h2>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-card">
+            <span class="story-num">01</span>
+            <h3>สกัดเข้มข้นสมดุล</h3>
+            <p>คัดสรรหัวน้ำหอมคุณภาพสูง ผสมผสานความโปร่งใสของซิตรัสและชาขาว เข้ากับความนุ่มลึกของไม้หอมและมัสก์</p>
+          </div>
+          <div class="story-card">
+            <span class="story-num">02</span>
+            <h3>ขวดแก้วมินิมอลจับถนัดมือ</h3>
+            <p>ขวดแก้วหนาใสตัดเหลี่ยมอย่างประณีต หัวสเปรย์ละอองละเอียด กระจายกลิ่นสม่ำเสมอทุกครั้งที่กด</p>
+          </div>
+          <div class="story-card">
+            <span class="story-num">03</span>
+            <h3>ทดลองกลิ่นก่อนเปิดขวดจริง</h3>
+            <p>ทุกคำสั่งซื้อมาพร้อมหลอดทดลองกลิ่นขนาดพกพา ให้คุณลองฉีดก่อนตัดสินใจเปิดซีลขวดใหญ่</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Grid -->
+    <section id="collection" class="container collection-section">
+      <div class="section-heading flex-between">
+        <div>
+          <span class="eyebrow">CURATED LINEUP</span>
+          <h2>กลิ่นทั้งหมดในคอลเลกชัน</h2>
+        </div>
+        <p class="section-sub">คลิกที่กลิ่นใดก็ได้เพื่อดูรายละเอียดและเลือกขนาด</p>
+      </div>
+
+      <div class="collection-grid" id="collectionGrid"></div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="container faq-section">
+      <div class="section-heading">
+        <span class="eyebrow">FREQUENTLY ASKED</span>
+        <h2>คำถามที่พบบ่อย</h2>
+      </div>
+      <div class="faq-box">
+        <div class="accordion-item open">
+          <button type="button" class="accordion-trigger">
+            <span>น้ำหอมแต่ละกลิ่นต่างกันอย่างไร?</span>
+            <span class="acc-icon">−</span>
+          </button>
+          <div class="accordion-content">
+            <p><strong>01 Velour Fig &amp; Cedar</strong> เน้นความเขียวละมุนของใบมะเดื่อและไม้ซีดาร์, <strong>02 Linen &amp; White Tea</strong> เน้นความสะอาดโปร่งสบายเหมือนผ้าลินินตากแดด และ <strong>03 Smoked Amber &amp; Vetiver</strong> เน้นความอบอุ่นลุ่มลึกสุขุมสำหรับช่วงค่ำหรือห้องแอร์</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button type="button" class="accordion-trigger">
+            <span>สามารถเปลี่ยนหรือคืนสินค้าได้ไหม?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <p>หากยังไม่แกะซีลพลาสติกของขวดใหญ่ สามารถแจ้งเปลี่ยนกลิ่นหรือคืนสินค้าได้ภายใน 7 วันหลังได้รับพัสดุ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-logo footer-logo">KORA &amp; DEW</div>
+        <p class="footer-copy">น้ำหอมมินิมอลที่คัดสรรกลิ่นอย่างตั้งใจ เพื่อความรู้สึกสงบและมั่นใจในทุกวัน</p>
+      </div>
+      <div class="footer-links">
+        <a href="#product-showcase">หน้ารายละเอียดสินค้า</a>
+        <a href="#collection">คอลเลกชัน</a>
+        <a href="#faq">คำถามที่พบบ่อย</a>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 KORA &amp; DEW Atelier. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay">
+    <aside class="cart-drawer" aria-label="ตะกร้าสินค้า">
+      <div class="drawer-head">
+        <h3>ตะกร้าของคุณ (<span id="drawerItemCount">0</span>)</h3>
+        <button type="button" class="icon-btn" id="closeCartBtn" aria-label="ปิดตะกร้า">&times;</button>
+      </div>
+
+      <div class="shipping-bar-wrap">
+        <p class="shipping-text" id="shippingText">สั่งซื้อเพิ่มอีก ฿2,500 เพื่อรับสิทธิ์ส่งฟรีทั่วประเทศ</p>
+        <div class="shipping-track">
+          <div class="shipping-fill" id="shippingFill"></div>
+        </div>
+      </div>
+
+      <div class="cart-items" id="cartItemsContainer"></div>
+
+      <div class="cart-footer" id="cartFooter">
+        <div class="cart-note-row">
+          <label for="orderNote">หมายเหตุถึงร้าน (เช่น คำอวยพรของขวัญ)</label>
+          <input type="text" id="orderNote" placeholder="พิมพ์ข้อความสั้นๆ ที่นี่..." />
+        </div>
+        <div class="cart-subtotal-row">
+          <span>ยอดรวมสุทธิ</span>
+          <strong id="cartSubtotal">฿0</strong>
+        </div>
+        <button type="button" class="btn-primary checkout-btn" id="checkoutBtn">ดำเนินการสั่งซื้อ</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
